@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penjernih Gambar HD</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="box">
+    <img class="logo" src="assets/logo.svg" alt="Logo Penjernih Gambar HD">
+    <div>
+    <h1>Zylo Plus<br>Gambar HD</h1>
+    <span class="tag"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>POWERED BY MONDEV</span>
+    <p class="sub">Tempel link gambar, klik tombol, dan gambar buram jadi lebih tajam.</p>
+    </div>
+  </header>
+
+  <section class="box">
+    <label><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 9"/></svg>Upload Foto</label>
+    <div class="drop" id="drop"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Pilih atau seret foto ke sini<small>Otomatis diunggah lalu langsung dijernihkan</small></div>
+    <input type="file" id="file" accept="image/*" class="hidden">
+    <div class="or">&mdash; ATAU &mdash;</div>
+    <label for="url"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Link Gambar</label>
+    <input id="url" type="url" placeholder="https://contoh.com/gambar.jpg" autocomplete="off">
+    <div class="preview hidden" id="pv"><img id="pvImg" alt="Pratinjau"><small>Pratinjau asli</small></div>
+    <div class="row">
+      <button class="btn" id="go"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>Jernihkan Sekarang</button>
+      <button class="btn cyan" id="reset"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Reset</button>
+    </div>
+    <div id="status"></div>
+  </section>
+
+  <section class="box hidden" id="out">
+    <label><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M12 4v16"/></svg>Hasil: geser untuk bandingkan</label>
+    <div class="cmp" id="cmp">
+      <img id="after" alt="Sesudah">
+      <div class="top" id="top"><img id="before" alt="Sebelum"></div>
+      <span class="lbl a">Sebelum</span><span class="lbl b">Sesudah</span>
+      <div class="line" id="line"><div class="knob">&harr;</div></div>
+    </div>
+    <div class="row">
+      <a class="btn green" id="dl" target="_blank" rel="noopener" download><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>Unduh Hasil</a>
+      <button class="btn cyan" id="copy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span id="copyTxt">Salin Link</span></button>
+    </div>
+  </section>
+
+  <footer>Dibuat dengan <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg> &middot; Zylo Plus HD &middot; Egi Aditya</footer>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
